@@ -1,0 +1,24 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & local tooling
+.vscode/
+.idea/
+powershell.bat
+
+# Archives & large local model weights
+*.zip
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Datasets & secrets
+data/
+.env
+.streamlit/secrets.toml
