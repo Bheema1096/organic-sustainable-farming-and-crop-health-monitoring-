@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌱 GreenAI: AI-Powered Sustainable Organic Farming and Crop Health Monitoring
 
 **Center of Excellence (COE)**: Artificial Intelligence & Machine Learning (AI & ML), Computer Vision  
@@ -118,3 +119,7 @@ For your project presentation and viva with **Dr. Qawsar Gulzar**, you do not ne
 * **Preset 2: Nitrogen-Deficient Soil**: Simulates low Nitrogen ($85\text{ ppm}$), triggering enriched vermicompost + *Azotobacter* bio-fertilizer dosing.
 * **Preset 3: Acidic Soil Stress**: Simulates $\text{pH } 5.1$, triggering biochar and organic agricultural lime treatment.
 * **Preset 4: Optimal Balanced Organic Soil**: Demonstrates an ideal organic ecosystem with an **A+** Sustainability Score ($94/100$).
+=======
+# organic-sustainable-farming-and-crop-health-monitoring-
+This project help to farmers to identify the crop disease in early state .This module recommends organic fertilizers to the particular disease and also it will give voice over to the farmar   
+>>>>>>> c5358d0949d9be9e89bbfc61de62ccef01f67d95
